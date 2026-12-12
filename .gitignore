@@ -18,4 +18,3 @@ config/cmux-socket-password
 config/wedge-alarm
 config/herdr-presentation-spaces
 node_modules
-config.bat
