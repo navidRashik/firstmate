@@ -17,4 +17,3 @@ config/cmux-socket-password
 config/wedge-alarm
 config/herdr-child-workspaces
 node_modules
-config.bat
